@@ -1,6 +1,9 @@
 # Project Title
 Breakout
 
+## Goal
+> To relive the nostalgia of old video games through the creation of a modernized clone of the classic *Breakout*, with added features.
+
 # Team Members
 |Name               |Student ID|Role         |
 |:------------------|:-------- |------------:|
@@ -14,5 +17,4 @@ Breakout
 ## Engine/Framework
 Unity (C#)
 
-## Goal
-> To relive the nostalgia of old video games through the creation of a modernized clone of the classic *Breakout*, with added features.
+
